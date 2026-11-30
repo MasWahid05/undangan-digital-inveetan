@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inveetan — Jasa Undangan Digital Elegan, Siap 1×24 Jam</title>
+<meta name="description" content="Undangan digital pernikahan, khitan, aqiqah, ulang tahun & wisuda. 110+ tema premium, nama tamu personal, RSVP, musik, peta, amplop digital. Pesan mudah via WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Inveetan — Undangan Digital Elegan">
+<meta property="og:description" content="110+ tema premium. Kirim data via WhatsApp, undangan jadi dalam 1×24 jam.">
+<meta property="og:image" content="og.jpg">
+<meta name="theme-color" content="#de354c">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="hati.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brand:#3655a7; --brand-soft:#fdf0f2; --accent:#de354c; --accent-deep:#c92d43; --on-accent:#ffffff; --grad:linear-gradient(135deg,#ef5d70 0%,#de354c 55%,#c22a3c 100%);
+  --bg:#fffafa; --surface:#ffffff; --line:#f2e0e3; --text:#1b2445; --muted:#5b6382;
+  --radius:18px; --shadow:0 1px 2px rgb(27 36 69/.06),0 14px 40px rgb(27 36 69/.09);
+  --serif:'Plus Jakarta Sans',system-ui,sans-serif; --sans:'Plus Jakarta Sans',system-ui,sans-serif;
+  --wrap:min(1160px,100% - 32px); --sec:clamp(64px,10vw,120px); color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --brand:#9fb4f2; --brand-soft:#1d1a26; --bg:#121420; --surface:#1a1d2c; --line:#2c3047; --text:#eef0f8; --muted:#a8aec6;
+  --accent-deep:#ff7d8e; --shadow:0 1px 2px rgb(0 0 0/.4),0 14px 40px rgb(0 0 0/.4); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --brand:#9fb4f2; --brand-soft:#1d1a26; --bg:#121420; --surface:#1a1d2c; --line:#2c3047; --text:#eef0f8; --muted:#a8aec6;
+  --accent-deep:#ff7d8e; --shadow:0 1px 2px rgb(0 0 0/.4),0 14px 40px rgb(0 0 0/.4); color-scheme:dark}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:var(--sans);font-size:1.0625rem;line-height:1.7;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:800;line-height:1.1;letter-spacing:-.03em;margin:0 0 .45em;text-wrap:balance}
+h1{font-size:clamp(2.3rem,4.6vw + 1rem,4.3rem)}
+h2{font-size:clamp(2.1rem,3.5vw + 1rem,3.4rem)}
+h3{font-size:1.6rem}
+h1 em,h2 em{font-style:normal;color:var(--accent-deep);background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+p{margin:0 0 1em;max-width:62ch}
+.wrap{width:var(--wrap);margin-inline:auto}
+section{padding-block:var(--sec)}
+.alt{background:var(--brand-soft)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-deep);margin-bottom:14px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.lead{font-size:clamp(1.05rem,.6vw + .9rem,1.2rem);color:var(--muted)}
+.head{max-width:640px;margin-bottom:44px}
+.head.c{text-align:center;margin-inline:auto}.head.c p{margin-inline:auto}.head.c .eyebrow::after{content:"";width:28px;height:1px;background:currentColor}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--surface);padding:8px 14px;border-radius:8px;z-index:200}.skip:focus{left:8px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font:inherit;font-weight:600;font-size:.98rem;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-primary{background:var(--grad);color:var(--on-accent);box-shadow:0 6px 18px rgb(222 53 76/.25)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgb(222 53 76/.45)}
+.btn-dark{background:#3655a7;color:#fff}
+.btn-dark:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgb(54 85 167/.35)}
+.btn-ghost{border-color:var(--line);background:var(--surface);color:var(--text)}
+.btn-ghost:hover{border-color:var(--accent);transform:translateY(-2px)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
+.nav.scrolled{border-bottom-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.3rem;letter-spacing:.16em;color:#3655a7}
+.logo img{width:38px;height:38px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .logo{color:#9fb4f2}}:root[data-theme="dark"] .logo{color:#9fb4f2}
+.menu{display:flex;align-items:center;gap:30px;list-style:none;margin:0;padding:0}
+.menu a:not(.btn){text-decoration:none;font-weight:500;font-size:.95rem;color:var(--muted)}
+.menu a:not(.btn):hover{color:var(--text)}
+.menu .btn{min-height:44px;padding:0 20px}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:var(--surface);cursor:pointer}
+.burger i{display:block;width:18px;height:2px;background:var(--text);margin:4px auto}
+@media (max-width:900px){
+  .burger{display:block}
+  .menu{position:fixed;inset:72px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:var(--surface);border-bottom:1px solid var(--line);padding:8px 16px 20px;transform:translateY(-130%);transition:transform .3s;box-shadow:var(--shadow)}
+  .menu.open{transform:none}
+  .menu a:not(.btn){display:block;padding:14px 4px;border-bottom:1px solid var(--line)}
+  .menu .btn{margin-top:16px;width:100%}
+}
+
+/* hero */
+.hero{padding-block:clamp(40px,7vw,96px) clamp(64px,9vw,110px);position:relative;isolation:isolate;overflow-x:clip}
+.hero::before{content:"";position:absolute;right:-12%;top:-10%;width:70vw;height:70vw;max-width:820px;max-height:820px;background:radial-gradient(closest-side,rgb(222 53 76/.28),transparent);z-index:-1}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;background-image:radial-gradient(rgb(222 53 76/.35) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(90deg,transparent 40%,#000)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.trust{display:flex;flex-wrap:wrap;gap:30px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+.trust b{display:block;font-family:var(--serif);font-size:2rem;letter-spacing:-.03em;line-height:1;color:var(--text);font-weight:700}
+.stage{position:relative;height:clamp(440px,48vw,580px)}
+.phone{position:absolute;width:clamp(190px,19vw,250px);aspect-ratio:9/19;border-radius:34px;padding:9px;background:#151a2e;box-shadow:0 30px 60px rgb(17 23 26/.35),inset 0 0 0 1.5px #3a4366;overflow:hidden}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:26px;background:linear-gradient(160deg,#3655a7,#de354c)}
+.phone::before{content:"";position:absolute;top:16px;left:50%;translate:-50% 0;width:62px;height:16px;border-radius:10px;background:#151a2e;z-index:2}
+.p1{left:50%;top:0;translate:-50% 0;z-index:3;animation:float 7s ease-in-out infinite}
+.p2{left:4%;top:12%;rotate:-9deg;z-index:2;opacity:.95;animation:float 8s ease-in-out -2s infinite}
+.p3{right:4%;top:12%;rotate:9deg;z-index:1;opacity:.95;animation:float 9s ease-in-out -4s infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.tag{position:absolute;z-index:4;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 14px;box-shadow:var(--shadow);font-size:.82rem;font-weight:600;display:flex;align-items:center;gap:10px}
+.tag svg{width:20px;height:20px;color:var(--accent-deep)}
+.tag.t1{left:0;bottom:16%}.tag.t2{right:0;top:4%}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.stage{height:420px;margin-top:10px}.phone{width:180px}.tag.t2{top:0}}
+@media (max-width:420px){.p2{left:-4%}.p3{right:-4%}.phone{width:160px}.stage{height:380px}}
+
+/* manfaat */
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.feat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:transform .25s,box-shadow .25s}
+.feat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feat .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--brand-soft);color:var(--accent-deep);margin-bottom:16px}
+.feat .ic svg{width:24px;height:24px}
+.feat h3{font-size:1.45rem;margin-bottom:.3em}
+.feat p{color:var(--muted);margin:0;font-size:.96rem}
+
+/* tema */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+.chip{min-height:42px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--accent)}
+.chip.on{background:#3655a7;color:#fff;border-color:#3655a7}
+.themes{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px}
+.th{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.th:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.th[hidden]{display:none}
+.th .img{position:relative;aspect-ratio:3/4;overflow:hidden;background:linear-gradient(160deg,#3655a7,#de354c);border:0;padding:0;cursor:pointer;width:100%}
+.th .img img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
+.th:hover .img img{transform:scale(1.05)}
+.th .img .play{position:absolute;inset:auto 12px 12px auto;display:inline-flex;align-items:center;gap:6px;background:rgb(17 23 26/.78);color:#fff;font-size:.78rem;font-weight:600;padding:7px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.th .img .play svg{width:14px;height:14px}
+.badge{position:absolute;left:12px;top:12px;background:var(--accent);color:var(--on-accent);font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.th .b{padding:16px 16px 18px;display:flex;flex-direction:column;gap:2px;flex:1}
+.th h3{font-size:1.4rem;margin:0}
+.th small{color:var(--muted);font-size:.82rem}
+.th .row{display:flex;gap:8px;margin-top:14px}
+.th .row .btn{min-height:42px;padding:0 14px;font-size:.85rem;flex:1}
+@media (max-width:600px){
+  .themes{grid-template-columns:1fr 1fr;gap:12px}
+  .th .b{padding:12px 12px 14px}.th h3{font-size:1.2rem}
+  .th .row{gap:6px;margin-top:10px}.th .row .btn{min-height:44px;padding:0 8px;font-size:.8rem}
+  .th .img .play{inset:auto 8px 8px auto;padding:5px 9px;font-size:.7rem}
+  .badge{left:8px;top:8px;font-size:.62rem}
+  .chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:0 16px 4px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}.chip{flex:none}
+  .trust{gap:12px;flex-wrap:nowrap;justify-content:space-between;font-size:.8rem}.trust b{font-size:1.7rem}
+}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px}
+.search{flex:1 1 320px;position:relative;display:block}
+.search svg{position:absolute;left:18px;top:50%;translate:0 -50%;width:20px;height:20px;color:var(--muted);pointer-events:none}
+.search input,.gaya select{width:100%;min-height:52px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit;font-size:.95rem;transition:border-color .2s,box-shadow .2s}
+.search input{padding:0 20px 0 50px}
+.gaya{flex:0 1 240px;display:block}
+.gaya select{padding:0 44px 0 20px;appearance:none;-webkit-appearance:none;cursor:pointer;background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23c92d43' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 18px center}
+.search input:focus,.gaya select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgb(222 53 76/.2)}
+.chip .n{display:inline-block;margin-left:6px;font-size:.75rem;opacity:.6;font-weight:600}
+.count{color:var(--muted);font-size:.88rem;margin:-14px 0 18px}
+.th{animation:muncul .5s ease both}
+@keyframes muncul{from{opacity:0;transform:translateY(14px)}}
+.empty{text-align:center;padding:48px 20px;background:var(--surface);border:1px dashed var(--accent);border-radius:var(--radius)}
+.empty strong{font-family:var(--serif);font-size:1.7rem;display:block;font-weight:600}.empty p{color:var(--muted);margin:6px auto 18px}
+.moreb{display:flex;justify-content:center;margin-top:36px}.moreb[hidden]{display:none}
+@media (max-width:600px){.gaya{flex:1 1 100%}.count{margin-top:-18px}}
+.more{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;background:var(--surface);border:1px dashed var(--accent);border-radius:var(--radius);padding:24px 28px}
+.more p{margin:0;color:var(--muted)}.more strong{color:var(--text);font-family:var(--serif);font-size:1.5rem;display:block;font-weight:600}
+
+/* langkah */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;counter-reset:s;padding:0;margin:0;list-style:none}
+.steps li{counter-increment:s;position:relative;padding:28px 24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--serif);font-size:3rem;font-weight:700;line-height:1;color:var(--accent);display:block;margin-bottom:10px}
+.steps h3{font-size:1.4rem}.steps p{color:var(--muted);margin:0;font-size:.95rem}
+
+/* harga */
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;align-items:stretch}
+.price{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:32px 28px;display:flex;flex-direction:column;position:relative}
+.price.pop{background:#3655a7;color:#ffffff;border-color:#3655a7;box-shadow:0 24px 50px rgb(54 85 167/.3)}
+.price.pop .muted,.price.pop li{color:#d9e0f5}
+.price .ribbon{position:absolute;top:-13px;left:28px;background:var(--accent);color:var(--on-accent);font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.price h3{font-size:1.8rem;margin-bottom:.1em}
+.muted{color:var(--muted);font-size:.92rem;margin:0}
+.price .n{font-family:var(--serif);font-size:2.6rem;letter-spacing:-.03em;font-weight:700;line-height:1;margin:20px 0 4px}
+.price .n s{font-size:1.2rem;opacity:.55;font-weight:500;margin-left:6px}
+.price ul{list-style:none;padding:0;margin:22px 0 28px;display:grid;gap:10px;font-size:.94rem;color:var(--muted)}
+.price li{display:flex;gap:10px;align-items:flex-start}
+.price li svg{width:18px;height:18px;flex:none;margin-top:4px;color:var(--accent)}
+.price .btn{margin-top:auto;width:100%}
+.note{text-align:center;color:var(--muted);font-size:.88rem;margin:28px auto 0}
+
+/* testimoni */
+.quotes{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.quote{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;margin:0;display:flex;flex-direction:column}
+.quote::before{content:"“";position:absolute;right:22px;top:4px;font-family:var(--serif);font-size:5rem;line-height:1;color:var(--accent);opacity:.35}
+.quote .stars{color:var(--accent);letter-spacing:3px;font-size:1rem}
+.quote p{font-size:1.08rem;font-weight:500;line-height:1.6;margin:12px 0 22px;flex:1}
+.quote .who{display:flex;align-items:center;gap:12px;padding-top:18px;border-top:1px solid var(--line)}
+.av{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:.95rem;color:#fff;background:linear-gradient(140deg,#3655a7,#de354c)}
+.quote cite{font-style:normal;font-weight:600;font-size:.92rem;line-height:1.35}.quote cite span{display:block;color:var(--muted);font-weight:400;font-size:.8rem}
+.quote .tm{margin-left:auto;font-size:.72rem;font-weight:600;color:var(--accent-deep);background:var(--brand-soft);padding:4px 10px;border-radius:999px;white-space:nowrap}
+
+/* notifikasi pesanan */
+.toast{position:fixed;left:18px;bottom:18px;z-index:70;width:min(390px,calc(100% - 100px));display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 38px 12px 12px;box-shadow:0 18px 44px rgb(27 36 69/.22);text-decoration:none;color:var(--text);opacity:0;transform:translateY(24px) scale(.97);pointer-events:none;transition:opacity .45s ease,transform .45s cubic-bezier(.2,.9,.3,1.2)}
+.toast.show{opacity:1;transform:none;pointer-events:auto}
+.toast::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:var(--accent)}
+.toast .av{width:46px;height:46px}
+.toast .av svg{width:22px;height:22px}
+.toast .tx{font-size:.84rem;line-height:1.45;min-width:0}
+.toast .tx b{font-weight:700}
+.toast .tx .pk{color:var(--accent-deep);font-weight:700}
+.toast .tx small{display:flex;align-items:center;gap:6px;margin-top:3px;color:var(--muted);font-size:.74rem}
+.toast .tx small i{width:7px;height:7px;border-radius:50%;background:#22a565;box-shadow:0 0 0 3px rgb(34 165 101/.18)}
+.toast .x{position:absolute;top:6px;right:6px;width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:var(--muted);font-size:1.15rem;line-height:1;cursor:pointer}
+.toast .x:hover{background:var(--brand-soft);color:var(--text)}
+@media (max-width:600px){.toast{left:12px;bottom:14px;width:calc(100% - 92px)}.toast .av{width:40px;height:40px}}
+
+/* faq */
+.faq{max-width:760px;margin-inline:auto}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-top:12px}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--accent-deep);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--muted);font-size:.96rem}
+
+/* cta */
+.cta{position:relative;overflow:hidden;background:#3655a7;color:#ffffff;border-radius:32px;padding:clamp(40px,7vw,80px) clamp(24px,5vw,64px);text-align:center;isolation:isolate}
+.cta::before{content:"";position:absolute;inset:-40% -20% auto auto;width:520px;height:520px;background:radial-gradient(closest-side,rgb(222 53 76/.35),transparent);z-index:-1}
+.cta h2 em{background:linear-gradient(135deg,#ffc2cb,#ff8c9c);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.price.pop li svg{color:#ffb3bf}
+.cta p{color:#d9e0f5;margin-inline:auto}
+.cta .actions{justify-content:center}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgb(255 255 255/.35)}
+
+footer{padding-block:48px 90px;color:var(--muted);font-size:.92rem;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+footer a{text-decoration:none}footer a:hover{color:var(--text)}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 26px rgb(0 0 0/.25);transition:transform .2s}
+.wa-float:hover{transform:scale(1.08)}.wa-float svg{width:30px;height:30px}
+
+/* modal demo */
+.modal{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;gap:32px;padding:20px;background:rgb(17 21 42/.78);backdrop-filter:blur(6px)}
+.modal.open{display:flex}
+.mframe{position:relative;width:min(390px,100%);height:min(800px,calc(100vh - 40px));border-radius:40px;padding:10px;background:#11152a;box-shadow:0 40px 80px rgb(0 0 0/.5),inset 0 0 0 1.5px #3a4366}
+.mframe iframe{width:100%;height:100%;border:0;border-radius:31px;background:#fff}
+.mframe .load{position:absolute;inset:10px;border-radius:31px;display:grid;place-items:center;color:#d9e0f5;font-size:.9rem;background:linear-gradient(160deg,#3655a7,#de354c);pointer-events:none;transition:opacity .4s}
+.mframe.ok .load{opacity:0}
+.mside{color:#ffffff;max-width:300px}
+.mside h3{font-size:2.2rem;color:#fff}
+.mside p{color:#d9e0f5;font-size:.95rem}
+.mside .btn{width:100%;margin-top:10px}
+.mside .btn-ghost{background:transparent;color:#fff;border-color:rgb(255 255 255/.3)}
+.close{position:absolute;top:16px;right:16px;width:46px;height:46px;border-radius:50%;border:0;background:rgb(255 255 255/.14);color:#fff;font-size:1.6rem;cursor:pointer;z-index:2}
+.close:hover{background:rgb(255 255 255/.25)}
+.mbar{display:none}
+@media (max-width:820px){
+  .modal{padding:0;flex-direction:column;gap:0;background:#11152a}
+  .mside{display:none}
+  .mframe{width:100%;height:auto;flex:1;border-radius:0;padding:0;box-shadow:none}
+  .mframe iframe,.mframe .load{border-radius:0;inset:0}
+  .mbar{display:flex;gap:8px;width:100%;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#11152a}
+  .mbar .btn{flex:1;min-height:46px;font-size:.88rem;padding:0 12px}
+  .mbar .btn-ghost{background:transparent;color:#fff;border-color:rgb(255 255 255/.3)}
+  .close{top:10px;right:10px;background:rgb(0 0 0/.55)}
+}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke isi</a>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#" aria-label="Inveetan, beranda">
+    <img src="hati.png" alt="" width="38" height="38">
+    INVEETAN
+  </a>
+  <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+  <ul class="menu" id="menu">
+    <li><a href="#tema">Tema</a></li>
+    <li><a href="#fitur">Fitur</a></li>
+    <li><a href="#harga">Harga</a></li>
+    <li><a href="#cara">Cara Pesan</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a class="btn btn-dark" href="#" data-wa="Halo Inveetan, saya mau pesan undangan digital.">Pesan via WhatsApp</a></li>
+  </ul>
+</div></header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero"><div class="wrap">
+  <div class="reveal">
+    <span class="eyebrow">Undangan digital premium</span>
+    <h1>Undangan yang dikenang, <em>bahkan sebelum</em> acaranya dimulai.</h1>
+    <p class="lead">Pilih dari 110+ tema — pernikahan, adat Nusantara, khitan, aqiqah, ulang tahun, hingga wisuda. Kirim data Anda lewat WhatsApp, undangan siap disebar dalam 1×24 jam.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#tema">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        Lihat Pilihan Tema</a>
+      <a class="btn btn-ghost" href="#" data-wa="Halo Inveetan, saya mau konsultasi undangan digital.">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>
+        Konsultasi Gratis</a>
+    </div>
+    <!-- GANTI: angka sesuai data asli Anda -->
+    <div class="trust">
+      <div><b data-count="110">0</b>+ tema premium</div>
+      <div><b>1×24</b>jam jadi</div>
+      <div><b>∞</b>tamu tanpa batas</div>
+    </div>
+  </div>
+  <div class="stage reveal" aria-hidden="true">
+    <div class="phone p2"><img src="https://sgp1.vultrobjects.com/production-invee/templates/floral-12.jpg" alt="" width="250" height="528"></div>
+    <div class="phone p3"><img src="https://sgp1.vultrobjects.com/production-invee/templates/cinematic-adat-1.jpg" alt="" width="250" height="528"></div>
+    <div class="phone p1"><img src="https://sgp1.vultrobjects.com/production-invee/templates/luxury-1.jpg" alt="" width="250" height="528"></div>
+    <div class="tag t1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>Musik latar</div>
+    <div class="tag t2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Kepada: Bapak Andi</div>
+  </div>
+</div></section>
+
+<!-- TEMA -->
+<section class="alt" id="tema"><div class="wrap">
+  <div class="head reveal">
+    <span class="eyebrow">Galeri tema</span>
+    <h2>Coba langsung, <em>rasakan</em> sebelum memesan.</h2>
+    <p class="lead">Ketuk tema untuk membuka demonya. Semua tema bisa diisi nama, foto, lagu, dan cerita Anda sendiri.</p>
+  </div>
+  <div class="tools reveal">
+    <label class="search"><span class="sr">Cari tema</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="cari" type="search" placeholder="Cari tema: floral, jawa, khitan…" autocomplete="off"></label>
+    <label class="gaya"><span class="sr">Pilih gaya tema</span><select id="gaya"><option value="">Semua gaya</option></select></label>
+  </div>
+  <div class="chips reveal" role="group" aria-label="Saring jenis acara" id="chips"></div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="themes" id="themes"></div>
+  <div class="empty" id="empty" hidden>
+    <strong>Tema tidak ditemukan</strong>
+    <p>Coba kata lain, atau tanyakan langsung kepada kami.</p>
+    <a class="btn btn-ghost" href="#" data-wa="Halo Inveetan, saya mencari tema undangan yang cocok.">Tanya via WhatsApp</a>
+  </div>
+  <div class="moreb"><button class="btn btn-dark" id="lebih">Tampilkan lebih banyak</button></div>
+</div></section>
+
+<!-- FITUR -->
+<section id="fitur"><div class="wrap">
+  <div class="head c reveal">
+    <span class="eyebrow">Semua sudah termasuk</span>
+    <h2>Satu tautan, <em>semua urusan</em> tamu beres.</h2>
+  </div>
+  <div class="feats">
+    <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div><h3>Nama tamu personal</h3><p>Setiap tamu menerima tautan dengan namanya sendiri — terasa diundang secara khusus.</p></div>
+    <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>RSVP &amp; buku ucapan</h3><p>Tamu konfirmasi hadir dan menulis doa. Anda tahu jumlah tamu tanpa tanya satu per satu.</p></div>
+    <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s-8-6.2-8-12a8 8 0 0 1 16 0c0 5.8-8 12-8 12z"/><circle cx="12" cy="10" r="3"/></svg></div><h3>Peta lokasi</h3><p>Satu ketukan langsung ke Google Maps. Tidak ada lagi tamu yang nyasar.</p></div>
+    <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div><h3>Musik &amp; galeri foto</h3><p>Lagu pilihan Anda mengiringi foto prewedding atau momen keluarga.</p></div>
+    <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M5 3 2 6M22 6l-3-3"/></svg></div><h3>Hitung mundur</h3><p>Penghitung hari menuju acara, plus tombol simpan ke kalender tamu.</p></div>
+    <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div><h3>Amplop digital</h3><p>Nomor rekening atau e-wallet dengan tombol salin, bagi tamu yang berhalangan hadir.</p></div>
+  </div>
+</div></section>
+
+<!-- CARA PESAN -->
+<section class="alt" id="cara"><div class="wrap">
+  <div class="head reveal">
+    <span class="eyebrow">Cara pesan</span>
+    <h2>Empat langkah, <em>tanpa ribet</em>.</h2>
+  </div>
+  <ol class="steps">
+    <li class="reveal"><h3>Pilih tema</h3><p>Jelajahi galeri dan coba demonya. Catat nama tema favorit Anda.</p></li>
+    <li class="reveal"><h3>Kirim data</h3><p>Chat kami via WhatsApp: nama, tanggal, lokasi, foto, dan lagu pilihan.</p></li>
+    <li class="reveal"><h3>Kami buatkan</h3><p>Draf jadi dalam 1×24 jam. Periksa dan minta revisi bila perlu.</p></li>
+    <li class="reveal"><h3>Sebar ke tamu</h3><p>Terima tautan undangan dan daftar nama tamu, tinggal bagikan.</p></li>
+  </ol>
+</div></section>
+
+<!-- HARGA — GANTI: sesuaikan nama paket, harga, dan isi fitur -->
+<section id="harga"><div class="wrap">
+  <div class="head c reveal">
+    <span class="eyebrow">Harga paket</span>
+    <h2>Lebih hemat dari <em>satu boks</em> undangan cetak.</h2>
+    <p class="lead">Bayar sekali, tanpa biaya bulanan, tamu tanpa batas.</p>
+  </div>
+  <div class="prices">
+    <div class="price reveal">
+      <h3>Basic</h3><p class="muted">Cukup untuk acara sederhana</p>
+      <div class="n">Rp49rb</div><p class="muted">sekali bayar</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Pilihan tema Minimalist &amp; Floral</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Nama tamu personal</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Peta, hitung mundur, musik</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Aktif 3 bulan · 1× revisi</li>
+      </ul>
+      <a class="btn btn-ghost" href="#" data-wa="Halo Inveetan, saya mau pesan paket Basic.">Pilih Basic</a>
+    </div>
+    <div class="price pop reveal">
+      <span class="ribbon">Paling dipilih</span>
+      <h3>Premium</h3><p class="muted">Semua fitur untuk hari besar Anda</p>
+      <div class="n">Rp99rb<s>Rp149rb</s></div><p class="muted">sekali bayar</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Semua 110+ tema premium</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>RSVP &amp; buku ucapan</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Galeri foto &amp; amplop digital</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Aktif 1 tahun · 3× revisi</li>
+      </ul>
+      <a class="btn btn-primary" href="#" data-wa="Halo Inveetan, saya mau pesan paket Premium.">Pilih Premium</a>
+    </div>
+    <div class="price reveal">
+      <h3>Eksklusif</h3><p class="muted">Untuk kesan paling istimewa</p>
+      <div class="n">Rp199rb</div><p class="muted">sekali bayar</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Semua fitur Premium</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Tema Cinematic &amp; Wedding Game</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Video &amp; kisah cinta</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Aktif selamanya · revisi sepuasnya</li>
+      </ul>
+      <a class="btn btn-ghost" href="#" data-wa="Halo Inveetan, saya mau pesan paket Eksklusif.">Pilih Eksklusif</a>
+    </div>
+  </div>
+  <p class="note">Butuh untuk instansi, sekolah, atau acara kantor? <a href="#" data-wa="Halo Inveetan, saya mau tanya harga undangan untuk instansi.">Tanyakan harga khusus</a>.</p>
+</div></section>
+
+<!-- TESTIMONI — diisi otomatis dari daftar TESTIMONI di bagian <script> -->
+<section class="alt" id="ulasan" hidden><div class="wrap">
+  <div class="head c reveal">
+    <span class="eyebrow">Kata mereka</span>
+    <h2>Tamu senang, <em>tuan rumah</em> tenang.</h2>
+  </div>
+  <div class="quotes" id="quotes"></div>
+</div></section>
+
+<!-- FAQ -->
+<section id="faq"><div class="wrap">
+  <div class="head c reveal">
+    <span class="eyebrow">Pertanyaan umum</span>
+    <h2>Yang sering <em>ditanyakan</em>.</h2>
+  </div>
+  <div class="faq reveal">
+    <details><summary>Berapa lama undangan selesai dibuat?</summary><p>Draf pertama selesai paling lambat 1×24 jam setelah data lengkap kami terima. Revisi biasanya selesai di hari yang sama.</p></details>
+    <details><summary>Data apa saja yang perlu saya siapkan?</summary><p>Nama lengkap, nama orang tua (opsional), tanggal &amp; jam acara, alamat lokasi, foto, judul lagu, dan nomor rekening untuk amplop digital bila diinginkan. Kami kirimkan formulirnya via WhatsApp.</p></details>
+    <details><summary>Apakah ada batas jumlah tamu?</summary><p>Tidak ada. Anda bisa membuat tautan nama tamu sebanyak yang dibutuhkan dan membagikannya lewat WhatsApp, Instagram, atau media lain.</p></details>
+    <details><summary>Bisakah saya ganti tema setelah memesan?</summary><p>Bisa, selama undangan belum disebar. Kabari kami tema penggantinya dan kami pindahkan datanya.</p></details>
+    <details><summary>Bagaimana cara pembayarannya?</summary><p>Transfer bank atau e-wallet. Pembayaran dilakukan setelah Anda memilih tema dan paket. <!-- GANTI: sesuaikan sistem bayar (DP/lunas) --></p></details>
+    <details><summary>Apakah bisa untuk acara selain pernikahan?</summary><p>Tentu. Tersedia tema khitan, aqiqah, ulang tahun, wisuda, tunangan, baby shower, syukuran, hingga undangan rapat atau acara kantor.</p></details>
+  </div>
+</div></section>
+
+<!-- CTA AKHIR -->
+<section style="padding-top:0"><div class="wrap">
+  <div class="cta reveal">
+    <span class="eyebrow" style="color:#ffb3bf">Siap disebar besok</span>
+    <h2>Sudah menemukan <em>tema impian?</em></h2>
+    <p class="lead" style="color:#d9e0f5">Kirim nama temanya ke WhatsApp kami. Konsultasi gratis, tanpa kewajiban memesan.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#" data-wa="Halo Inveetan, saya sudah pilih tema dan mau pesan undangan.">Pesan Sekarang via WhatsApp</a>
+      <a class="btn btn-ghost" href="#tema">Lihat Semua Tema</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><img src="logo.png" alt="Inveetan" width="96" height="95" style="margin-bottom:10px"><br>Jasa undangan digital — pernikahan, khitan, aqiqah, ulang tahun &amp; wisuda.</div>
+  <div><a href="#" data-wa="Halo Inveetan">WhatsApp</a> · <a href="#tema">Katalog tema</a><br>© <span id="yr">2026</span> Inveetan</div>
+</div></footer>
+
+<a class="wa-float" href="#" data-wa="Halo Inveetan, saya mau tanya undangan digital." aria-label="Chat WhatsApp">
+  <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>
+</a>
+
+<!-- Notifikasi pesanan / promo -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <a id="tLink" href="#harga" style="display:flex;gap:12px;align-items:center;text-decoration:none;color:inherit;min-width:0"><span class="av" id="tAv"></span><span class="tx" id="tTx"></span></a>
+  <button class="x" id="tX" aria-label="Tutup notifikasi">×</button>
+</div>
+
+<!-- Pratinjau demo tema -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <button class="close" id="mClose" aria-label="Tutup pratinjau">×</button>
+  <div class="mframe" id="mFrame"><div class="load">Memuat demo…</div><iframe id="mIframe" title="Demo tema undangan" loading="lazy" allow="autoplay"></iframe></div>
+  <div class="mside">
+    <span class="eyebrow" style="color:#ffb3bf">Demo tema</span>
+    <h3 id="mTitle">Tema</h3>
+    <p>Gulir di dalam layar untuk melihat seluruh isi undangan. Nama, foto, dan lagu akan diganti dengan milik Anda.</p>
+    <a class="btn btn-primary" id="mOrder" href="#" target="_blank" rel="noopener">Pesan Tema Ini</a>
+    <a class="btn btn-ghost" id="mOpen" href="#" target="_blank" rel="noopener">Buka Layar Penuh</a>
+  </div>
+  <div class="mbar"><a class="btn btn-ghost" id="mOpen2" href="#" target="_blank" rel="noopener">Layar Penuh</a><a class="btn btn-primary" id="mOrder2" href="#" target="_blank" rel="noopener">Pesan Tema Ini</a></div>
+</div>
+
+<script>
+/* ====== PENGATURAN — ubah di sini ====== */
+const WA = "6281218970872";            // nomor WhatsApp pemesanan (format 62...)
+
+/* PESANAN ASLI — muncul sebagai notifikasi di layar. Tambahkan setiap ada pembeli baru (dengan izinnya).
+   Format: [nama, kota, paket, harga, "TAHUN-BL-TG JJ:MM"]. Bila kosong, notifikasi menampilkan info promo. */
+const PEMBELIAN = [
+  // CEK: paket & tanggal di bawah perlu disamakan dengan catatan pesanan asli
+  ["Zulfa",   "", "Premium",   "Rp99rb",  "2026-11-30 06:12"],
+  ["Riyan",   "", "Eksklusif", "Rp199rb", "2026-11-28 22:37"],
+  ["Rita",    "", "Basic",     "Rp49rb",  "2026-11-25 12:03"],
+  ["Heni",    "", "Premium",   "Rp99rb",  "2026-11-25 20:51"],
+  ["Zabar",   "", "Premium",   "Rp99rb",  "2026-11-19 09:26"],
+  ["Renata",  "", "Eksklusif", "Rp199rb", "2026-11-14 15:08"],
+  ["Brian",   "", "Basic",     "Rp49rb",  "2026-11-09 23:14"],
+  ["Cheryl",  "", "Eksklusif", "Rp199rb", "2026-11-02 10:47"],
+  ["Alvian",  "", "Premium",   "Rp99rb",  "2026-10-27 17:33"],
+  ["Ethan",   "", "Basic",     "Rp49rb",  "2026-10-21 07:55"],
+  ["Malvino", "", "Premium",   "Rp99rb",  "2026-10-16 19:19"],
+  ["Ezra",    "", "Eksklusif", "Rp199rb", "2026-10-08 13:41"],
+  ["Jessica", "", "Premium",   "Rp99rb",  "2026-10-03 21:06"],
+];
+
+/* ULASAN ASLI — dari chat/pesan pelanggan (dengan izinnya). Bagian testimoni tersembunyi bila kosong.
+   Format: {nama, kota, acara, tema, bintang, isi} */
+const TESTIMONI = [
+  // {nama:"Rian & Sari", kota:"Bekasi", acara:"Pernikahan", tema:"Luxury 1", bintang:5, isi:"Tulis ulasan asli di sini."},
+];
+const KODE = "GqpOGy7E";               // kode katalog invee Anda
+const TEMA = [                          // semua tema: [slug, nama, kategori, label, (gambar)]
+  ["wedding-game-5", "Wedding Game 5", "Wedding Game", "Baru"],
+  ["wedding-game-4", "Wedding Game 4", "Wedding Game", "Baru"],
+  ["cinematic-adat-10", "2D Motion Adat 10 Jawa Siraman", "2D Motion Adat", "Baru"],
+  ["cinematic-adat-9", "2D Motion Adat 9 Yogyakarta", "2D Motion Adat", "Baru"],
+  ["cinematic-adat-8", "2D Motion Adat 8 Dayak", "2D Motion Adat", "Baru"],
+  ["cinematic-adat-7", "2D Motion Adat 7 Bugis", "2D Motion Adat", "Baru"],
+  ["cinematic-adat-6", "2D Motion Adat 6 Betawi", "2D Motion Adat", "Baru"],
+  ["cinematic-adat-5", "2D Motion Adat 5 Batak", "2D Motion Adat", "Baru"],
+  ["cinematic-adat-4", "2D Motion Adat 4 Sunda", "2D Motion Adat", "Baru"],
+  ["cinematic-adat-3", "2D Motion Adat 3 Minang", "2D Motion Adat", "Baru"],
+  ["cinematic-adat-2", "2D Motion Adat 2 Jawa", "2D Motion Adat", "Baru"],
+  ["cinematic-adat-1", "2D Motion Adat 1 Bali", "2D Motion Adat", "Baru"],
+  ["cinematic-parallax-6", "Cinematic Parallax 6", "Cinematic Parallax", "Baru"],
+  ["cinematic-parallax-5", "Cinematic Parallax 5", "Cinematic Parallax", "Baru"],
+  ["cinematic-parallax-4", "Cinematic Parallax 4", "Cinematic Parallax", "Baru"],
+  ["cinematic-parallax-3", "Cinematic Parallax 3", "Cinematic Parallax", "Baru"],
+  ["cinematic-parallax-2", "Cinematic Parallax 2", "Cinematic Parallax", "Baru"],
+  ["cinematic-parallax-1", "Cinematic Parallax 1", "Cinematic Parallax", "Baru"],
+  ["underwater-2", "Underwater 2", "Landscape Parallax", "Baru"],
+  ["mountain-2", "Mountain 2", "Landscape Parallax", "Baru"],
+  ["castle-lake", "Castle Lake", "Landscape Parallax", "Baru"],
+  ["fantasy-forest", "Fantasy Forest", "Landscape Parallax", "Baru"],
+  ["space", "Space", "Landscape Parallax", "Baru"],
+  ["urban-city", "Urban City", "Landscape Parallax", "Baru"],
+  ["sky", "Sky", "Landscape Parallax", "Baru"],
+  ["forest", "Forest", "Landscape Parallax", "Baru"],
+  ["floral-12", "Floral 12", "Floral", "Baru"],
+  ["floral-11", "Floral 11", "Floral", "Baru"],
+  ["floral-10", "Floral 10", "Floral", "Baru"],
+  ["luxury-5", "Luxury 5", "Luxury", "Baru"],
+  ["luxury-4", "Luxury 4", "Luxury", "Baru"],
+  ["luxury-3", "Luxury 3", "Luxury", "Baru"],
+  ["wedding-game-3", "Wedding Game 3", "Wedding Game", "Baru"],
+  ["wedding-game-2", "Wedding Game 2", "Wedding Game", "Baru"],
+  ["wedding-game-1", "Wedding Game 1", "Wedding Game", "Baru"],
+  ["mountain", "Mountain", "Landscape Parallax", "Premium", "minimalist-parallax-5"],
+  ["underwater", "Underwater", "Landscape Parallax", "Premium", "minimalist-parallax-4"],
+  ["the-sea", "The Sea", "Landscape Parallax", "Premium", "minimalist-parallax-3"],
+  ["galaxy", "Galaxy", "Landscape Parallax", "Premium", "minimalist-parallax-2"],
+  ["the-moon", "The Moon", "Landscape Parallax", "Premium", "minimalist-parallax-1"],
+  ["sumatera-utara", "Sumatera Utara", "Traditional", "Premium"],
+  ["sulawesi-selatan", "Sulawesi Selatan", "Traditional", "Premium"],
+  ["sumatera-barat", "Sumatera Barat", "Traditional", "Premium"],
+  ["jakarta", "Jakarta", "Traditional", "Premium"],
+  ["jawa-tengah", "Jawa Tengah", "Traditional", "Premium"],
+  ["jawa-barat", "Jawa Barat", "Traditional", "Premium"],
+  ["jawa-timur", "Jawa Timur", "Traditional", "Premium"],
+  ["bali", "Bali", "Traditional", "Premium"],
+  ["jawa", "Jawa", "Traditional", "Premium"],
+  ["sunda", "Sunda", "Traditional", "Premium"],
+  ["dayak", "Dayak", "Traditional", "Premium"],
+  ["banjar", "Banjar", "Traditional", "Premium"],
+  ["papua", "Papua", "Traditional", "Premium"],
+  ["melayu", "Melayu", "Traditional", "Premium"],
+  ["graduation-3", "Graduation 3", "Graduation", "Premium"],
+  ["graduation-2", "Graduation 2", "Graduation", "Premium"],
+  ["graduation-1", "Graduation 1", "Graduation", "Premium"],
+  ["baby-gender-reveal-1", "Baby Gender Reveal 1", "Baby Gender Reveal", "Premium"],
+  ["baby-shower-1", "Baby Shower 1", "Baby Shower", "Premium"],
+  ["meeting-invitation-2", "Meeting Invitation 2", "Meeting Invitation", "Premium"],
+  ["meeting-invitation-1", "Meeting Invitation 1", "Meeting Invitation", "Premium"],
+  ["bachelorette-1", "Bachelorette 1", "Bachelorette", "Premium"],
+  ["holiday-4", "Holiday 4", "Holiday", "Premium"],
+  ["holiday-3", "Holiday 3", "Holiday", "Premium"],
+  ["holiday-2", "Holiday 2", "Holiday", "Premium"],
+  ["holiday-1", "Holiday 1", "Holiday", "Premium"],
+  ["wedding-shower-1", "Wedding Shower 1", "Wedding Shower", "Premium"],
+  ["rehearsal-dinner-1", "Rehearsal Dinner 1", "Rehearsal Dinner", "Premium"],
+  ["engagement-2", "Engagement 2", "Engagement Ceremony", "Premium"],
+  ["birthday-3", "Birthday 3", "Birthday", "Premium"],
+  ["birthday-2", "Birthday 2", "Birthday", "Premium"],
+  ["luxury-2", "Luxury 2", "Luxury", "Premium"],
+  ["luxury-1", "Luxury 1", "Luxury", "Premium"],
+  ["elegant-2", "Elegant 2", "Elegant", "Premium"],
+  ["overlay-shadow-3", "Overlay Shadow 3", "Overlay Shadow", "Premium"],
+  ["overlay-shadow-2", "Overlay Shadow 2", "Overlay Shadow", "Premium"],
+  ["overlay-shadow-1", "Overlay Shadow 1", "Overlay Shadow", "Premium"],
+  ["minimalist-5", "Minimalist 5", "Minimalist", ""],
+  ["minimalist-4", "Minimalist 4", "Minimalist", ""],
+  ["floral-5", "Floral 5", "Floral", ""],
+  ["birthday-1", "Birthday 1", "Birthday", ""],
+  ["aqiqah-1", "Aqiqah 1", "Aqiqah", ""],
+  ["floral-4", "Floral 4", "Floral", ""],
+  ["floral-1", "Floral 1", "Floral", ""],
+  ["traditional-4", "Traditional 4", "Traditional", ""],
+  ["traditional-3", "Traditional 3", "Traditional", ""],
+  ["traditional-2", "Traditional 2", "Traditional", ""],
+  ["floral-3", "Floral 3", "Floral", ""],
+  ["traditional-1", "Traditional 1", "Traditional", ""],
+  ["elegant-1", "Elegant 1", "Elegant", ""],
+  ["minimalist-3", "Minimalist 3", "Minimalist", ""],
+  ["minimalist-2", "Minimalist 2", "Minimalist", ""],
+  ["minimalist-1", "Minimalist 1", "Minimalist", ""],
+  ["floral-6", "Floral 6", "Floral", ""],
+  ["floral-2", "Floral 2", "Floral", ""],
+  ["islamic-2", "Islamic 2", "Islamic", "Premium"],
+  ["khitan-1", "Khitan 1", "Khitan", "Premium"],
+  ["post-wedding-1", "Post Wedding 1", "Post Wedding Celebration", "Premium"],
+  ["wedding-anniversary-1", "Wedding Anniversary 1", "Wedding Anniversary Celebration", "Premium"],
+  ["engagement-1", "Engagement 1", "Engagement Ceremony", "Premium"],
+  ["islamic-1", "Islamic 1", "Islamic", "Premium"],
+  ["minimalist-12", "Minimalist 12", "Minimalist", "Premium"],
+  ["minimalist-11", "Minimalist 11", "Minimalist", "Premium"],
+  ["minimalist-10", "Minimalist 10", "Minimalist", "Premium"],
+  ["minimalist-9", "Minimalist 9", "Minimalist", "Premium"],
+  ["minimalist-8", "Minimalist 8", "Minimalist", "Premium"],
+  ["minimalist-7", "Minimalist 7", "Minimalist", "Premium"],
+  ["minimalist-6", "Minimalist 6", "Minimalist", "Premium"],
+  ["floral-9", "Floral 9", "Floral", "Premium"],
+  ["floral-8", "Floral 8", "Floral", "Premium"],
+  ["floral-7", "Floral 7", "Floral", "Premium"],
+  ["aqiqah-2", "Aqiqah 2", "Aqiqah", "Premium"]
+];
+/* ======================================= */
+
+/* jenis acara: kategori katalog dikelompokkan agar mudah dipilih */
+const JENIS=[
+  ["nikah","Pernikahan",["Wedding Game","Cinematic Parallax","Landscape Parallax","Floral","Luxury","Elegant","Overlay Shadow","Minimalist","Engagement Ceremony","Wedding Shower","Rehearsal Dinner","Bachelorette","Post Wedding Celebration","Wedding Anniversary Celebration"]],
+  ["adat","Adat Nusantara",["2D Motion Adat","Traditional"]],
+  ["islami","Islami",["Islamic"]],
+  ["anak","Khitan, Aqiqah & Anak",["Khitan","Aqiqah","Baby Shower","Baby Gender Reveal","Birthday"]],
+  ["acara","Wisuda & Acara",["Graduation","Meeting Invitation","Holiday"]]
+];
+const NAMA_KAT={"2D Motion Adat":"Adat Animasi 2D","Traditional":"Adat Tradisional","Landscape Parallax":"Lanskap Parallax","Engagement Ceremony":"Lamaran / Tunangan","Post Wedding Celebration":"Ngunduh Mantu","Wedding Anniversary Celebration":"Ulang Tahun Pernikahan","Meeting Invitation":"Rapat / Acara Kantor","Graduation":"Wisuda","Birthday":"Ulang Tahun","Holiday":"Hari Raya & Liburan","Islamic":"Islami"};
+const jenisDari=k=>(JENIS.find(j=>j[2].includes(k))||["acara"])[0];
+const namaKat=k=>NAMA_KAT[k]||k;
+const wa=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const demo=s=>`https://demo.invee.net/?template=${s}&code=${KODE}`;
+const pesan=n=>`Halo Inveetan, saya tertarik dengan tema *${n}*. Boleh info lebih lanjut?`;
+
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=wa(a.dataset.wa);a.target="_blank";a.rel="noopener"});
+document.getElementById("yr").textContent=new Date().getFullYear();
+
+/* galeri semua tema: filter jenis, gaya, pencarian, tampilkan bertahap */
+const box=document.getElementById("themes"),chips=document.getElementById("chips"),cari=document.getElementById("cari"),
+      gaya=document.getElementById("gaya"),lebih=document.getElementById("lebih"),countEl=document.getElementById("count"),emptyEl=document.getElementById("empty");
+const DATA=TEMA.map(([s,n,k,l,img])=>({s,n,k,l,img:img||s,j:jenisDari(k),q:(n+" "+k+" "+namaKat(k)).toLowerCase()}));
+const PER=()=>innerWidth<600?10:12;
+let fJenis="",fGaya="",fCari="",tampil=PER();
+chips.innerHTML=[["","Semua",DATA.length],...JENIS.map(([id,lbl])=>[id,lbl,DATA.filter(d=>d.j===id).length])]
+  .map(([id,lbl,n],i)=>`<button class="chip${i?"":" on"}" data-f="${id}">${lbl}<span class="n">${n}</span></button>`).join("");
+[...new Set(DATA.map(d=>d.k))].sort((a,b)=>namaKat(a).localeCompare(namaKat(b),"id"))
+  .forEach(k=>gaya.insertAdjacentHTML("beforeend",`<option value="${k}">${namaKat(k)} (${DATA.filter(d=>d.k===k).length})</option>`));
+const kartu=d=>`<article class="th">
+  <button class="img" data-demo="${d.s}" data-name="${d.n}" aria-label="Lihat demo ${d.n}">
+    <img src="https://sgp1.vultrobjects.com/production-invee/templates/${d.img}.jpg" alt="Tampilan tema ${d.n}" loading="lazy" width="300" height="400" onerror="this.style.opacity=0">
+    ${d.l?`<span class="badge">${d.l}</span>`:""}
+    <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Lihat demo</span>
+  </button>
+  <div class="b"><h3>${d.n}</h3><small>${namaKat(d.k)}</small>
+    <div class="row"><a class="btn btn-ghost" href="${demo(d.s)}" target="_blank" rel="noopener" data-demo="${d.s}" data-name="${d.n}">Demo</a><a class="btn btn-dark" href="${wa(pesan(d.n))}" target="_blank" rel="noopener">Pesan</a></div>
+  </div></article>`;
+function render(tambah){
+  const hasil=DATA.filter(d=>(!fJenis||d.j===fJenis)&&(!fGaya||d.k===fGaya)&&(!fCari||fCari.split(/\s+/).every(w=>d.q.includes(w))));
+  const awal=tambah?box.children.length:0;
+  const html=hasil.slice(awal,tampil).map(kartu).join("");
+  if(tambah)box.insertAdjacentHTML("beforeend",html);else box.innerHTML=html;
+  const n=Math.min(tampil,hasil.length);
+  countEl.textContent=hasil.length?`Menampilkan ${n} dari ${hasil.length} tema`:"";
+  emptyEl.hidden=hasil.length>0;
+  lebih.parentElement.hidden=n>=hasil.length;
+  lebih.textContent=`Tampilkan lebih banyak (${hasil.length-n} lagi)`;
+}
+const ulang=()=>{tampil=PER();render(false)};
+chips.addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;
+  chips.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===c));fJenis=c.dataset.f;fGaya="";gaya.value="";ulang()});
+gaya.addEventListener("change",()=>{fGaya=gaya.value;if(fGaya){fJenis="";chips.querySelectorAll(".chip").forEach((x,i)=>x.classList.toggle("on",i===0))}ulang()});
+let tunda;cari.addEventListener("input",()=>{clearTimeout(tunda);tunda=setTimeout(()=>{fCari=cari.value.trim().toLowerCase();ulang()},180)});
+lebih.addEventListener("click",()=>{tampil+=PER();render(true)});
+render(false);
+document.querySelector("[data-count]").dataset.count=DATA.length;
+
+/* modal demo */
+const modal=document.getElementById("modal"),ifr=document.getElementById("mIframe"),fr=document.getElementById("mFrame");let lastFocus;
+function openDemo(s,n){
+  lastFocus=document.activeElement;
+  document.getElementById("mTitle").textContent=n;
+  ["mOpen","mOpen2"].forEach(i=>document.getElementById(i).href=demo(s));
+  ["mOrder","mOrder2"].forEach(i=>document.getElementById(i).href=wa(pesan(n)));
+  fr.classList.remove("ok");ifr.src=demo(s);
+  modal.classList.add("open");document.body.style.overflow="hidden";document.getElementById("mClose").focus();
+}
+function closeDemo(){modal.classList.remove("open");ifr.src="about:blank";document.body.style.overflow="";lastFocus&&lastFocus.focus()}
+ifr.addEventListener("load",()=>{if(ifr.src!=="about:blank")fr.classList.add("ok")});
+box.addEventListener("click",e=>{const d=e.target.closest("[data-demo]");if(!d)return;e.preventDefault();openDemo(d.dataset.demo,d.dataset.name)});
+document.getElementById("mClose").onclick=closeDemo;
+modal.addEventListener("click",e=>{if(e.target===modal)closeDemo()});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&modal.classList.contains("open"))closeDemo()});
+
+/* testimoni dari daftar TESTIMONI */
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const inisial=n=>n.replace(/&/g," ").split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0].toUpperCase()).join("");
+if(TESTIMONI.length){
+  document.getElementById("ulasan").hidden=false;
+  document.getElementById("quotes").innerHTML=TESTIMONI.map(t=>{const b=Math.max(1,Math.min(5,t.bintang||5));return `<figure class="quote reveal">
+    <div class="stars" aria-label="${b} dari 5">${"★".repeat(b)}${"☆".repeat(5-b)}</div><p>“${esc(t.isi)}”</p>
+    <div class="who"><span class="av" aria-hidden="true">${esc(inisial(t.nama))}</span><cite>${esc(t.nama)}<span>${esc(t.acara||"")}${t.kota?", "+esc(t.kota):""}</span></cite>${t.tema?`<span class="tm">${esc(t.tema)}</span>`:""}</div></figure>`}).join("");
+}
+
+/* notifikasi: pesanan asli dari PEMBELIAN, atau info promo bila kosong */
+(()=>{
+  if(!PEMBELIAN.length)return;   // notifikasi hanya muncul bila ada data pembeli asli
+  const BLN=["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
+  const waktu=s=>{const m=String(s).match(/(\d{4})-(\d{2})-(\d{2})\s+(\d{2}):(\d{2})/);if(!m)return esc(s);
+    const d=new Date(`${m[1]}-${m[2]}-${m[3]}T${m[4]}:${m[5]}:00+07:00`),dt=(Date.now()-d)/6e4;
+    const rel=dt<1?"baru saja":dt<60?Math.floor(dt)+" menit lalu":dt<1440?Math.floor(dt/60)+" jam lalu":dt<2880?"kemarin":"";
+    return `${+m[3]} ${BLN[m[2]-1]} ${m[1]}, pukul ${m[4]}.${m[5]} WIB${rel?" · "+rel:""}`};
+  const ic=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+  const PROMO=[
+    {ic:ic('<path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>'),t:`<b>Paket Premium</b> kini <span class="pk">Rp99rb</span> — hemat Rp50rb`,s:"Promo terbatas",href:"#harga"},
+    {ic:ic('<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>'),t:`Coba demo <b>110+ tema</b> sebelum memesan`,s:"Gratis, tanpa daftar",href:"#tema"},
+    {ic:ic('<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>'),t:`<b>Konsultasi gratis</b> via WhatsApp`,s:"Tanya dulu, pesan belakangan",href:wa("Halo Inveetan, saya mau konsultasi undangan digital.")}
+  ];
+  const item=PEMBELIAN.length
+    ? PEMBELIAN.map(([n,k,p,h,w])=>({av:esc(inisial(n)),t:`<b>${esc(n)}</b>${k?" dari "+esc(k):""} telah membeli <span class="pk">Paket ${esc(p)} ${esc(h)}</span>`,s:waktu(w),href:"#harga"}))
+    : PROMO.map(p=>({av:p.ic,t:p.t,s:p.s,href:p.href}));
+  const el=document.getElementById("toast"),link=document.getElementById("tLink");let i=0,tm,stop=false;
+  try{stop=sessionStorage.getItem("toastOff")==="1"}catch(e){}
+  function tampil(){
+    if(stop)return;const x=item[i++%item.length];
+    document.getElementById("tAv").innerHTML=x.av;document.getElementById("tTx").innerHTML=`${x.t}<small><i></i>${x.s}</small>`;
+    link.href=x.href;const luar=x.href.startsWith("http");link.target=luar?"_blank":"";link.rel=luar?"noopener":"";
+    el.classList.add("show");tm=setTimeout(()=>{el.classList.remove("show");tm=setTimeout(tampil,9000)},6000);
+  }
+  document.getElementById("tX").onclick=()=>{stop=true;clearTimeout(tm);el.classList.remove("show");try{sessionStorage.setItem("toastOff","1")}catch(e){}};
+  tm=setTimeout(tampil,5000);
+})();
+
+/* navbar */
+const nav=document.getElementById("nav"),burger=document.getElementById("burger"),menu=document.getElementById("menu");
+addEventListener("scroll",()=>nav.classList.toggle("scrolled",scrollY>8),{passive:true});
+burger.onclick=()=>{const o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o)};
+menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{menu.classList.remove("open");burger.setAttribute("aria-expanded",false)}));
+
+/* animasi muncul + hitung naik */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.classList.add("in");io.unobserve(el);
+  el.querySelectorAll("[data-count]").forEach(n=>{const t=+n.dataset.count,s=performance.now();const f=x=>{const p=Math.min((x-s)/1200,1);n.textContent=Math.round(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+"ms";io.observe(el)});
+</script>
+</body>
+</html>
